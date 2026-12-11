@@ -1,0 +1,116 @@
+body{
+    background-color: #000000;
+    background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 20.5V18H0v-2h20v-2H0v-2h20v-2H0V8h20V6H0V4h20V2H0V0h22v20h2V0h2v20h2V0h2v20h2V0h2v20h2V0h2v20h2v2H20v-1.5zM0 20h2v20H0V20zm4 0h2v20H4V20zm4 0h2v20H8V20zm4 0h2v20h-2V20zm4 0h2v20h-2V20zm4 4h20v2H20v-2zm0 4h20v2H20v-2zm0 4h20v2H20v-2zm0 4h20v2H20v-2z' fill='%23f10000' fill-opacity='0.33' fill-rule='evenodd'/%3E%3C/svg%3E");
+    text-align: center;
+    font-family: Arial, 'Helvetica', sans-serif;
+}
+
+.cap, .cos, .peu{
+    width: 1200px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.cap{
+    width: 100%;
+}
+
+h1, h2, menu {
+    background: red;
+    color: white;
+    margin: auto;
+    padding: 10px 20px 0px 20px;
+}
+
+h1{
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+h2{
+    font-size: 50px;
+    text-transform: uppercase;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+menu{
+    font-size: 16px;
+    padding-bottom: 10px;
+}
+nav{
+    height: 400px;
+    width: 25%;
+    float: left;
+}
+
+main{
+    background: white;
+    height: 800px;
+    width: 50%;
+    float: left;
+    overflow-y: scroll;
+}
+
+aside{
+    background: darkred;
+    height: 400px;
+    width: 25%;
+    float: left;
+}
+
+img{
+    width: 100%;
+    background: grey;
+    margin-bottom: 28px;
+}
+
+h3{
+    color: darkred;
+    font-size: 32px;
+    font-weight: 700;
+    padding-bottom: 5px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: uppercase;
+}
+
+h3:hover{
+    color: darkred;
+    font-size: 38px;
+    font-weight: 700;
+    padding-bottom: 5px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: uppercase;
+}
+
+p{
+    color: black;
+    text-align: justify;
+    margin: 20px 20px 0px 20px;
+    line-height: 150%;
+}
+
+article{
+    margin-bottom: 48px;
+}
+
+li{
+    list-style-type: none;
+    background: darkred;
+    margin-top: 10px;
+    padding: 15px;
+}
+
+li:hover{
+    list-style-type: none;
+    background: darkred;
+    color: black;
+    margin-top: 10px;
+    padding: 15px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    text-align: left;
+}

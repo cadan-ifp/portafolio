@@ -1,0 +1,180 @@
+div{
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo{
+    width: 205px;
+    height: 200px;
+    background-color: navy;
+    margin: auto;
+    border-radius: 30%;
+    corner-shape: squircle;
+    font-size: 120px;
+    font-weight: bolder;
+    color: lightblue;
+    text-align: center;
+    line-height: 200px;
+    text-shadow: 3px 3px 3px black;
+    box-shadow: inset 4px 4px 15px lightblue,
+                3px 3px 5px black;
+}
+
+.filtres{
+    width: 1100px;
+    font-size: 30px;
+    font-weight: 550;
+    background: lightgrey;
+    margin-top: 40px;
+}
+
+.fila1{
+    width: 1100px;
+    height: 220px;
+    text-align: center;
+}
+
+.efecte{
+    width: 210px;
+    float: left;
+    margin: 5px;
+}
+
+img{
+    width: 210px;
+}
+
+p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.fila2{
+    width: 1100px;
+    height: 220px;
+    text-align: center;
+}
+
+.fila3{
+    width: 1100px;
+    height: 220px;
+    text-align: center;
+}
+
+.desenfocar img{
+    filter: blur(4px);
+}
+
+.grisos img{
+    filter: grayscale(100%);
+}
+
+.ombra img{
+    filter: drop-shadow(10px 10px 10px darkred);
+}
+
+.sepia img{
+    filter: sepia(100%);
+}
+
+.lluminositat img{
+    filter: brightness(200%);
+}
+
+.contrast img{
+    filter: contrast(140%);
+}
+
+.to img{
+    filter: hue-rotate(230deg);
+}
+
+.invertit img{
+    filter: invert(90deg);
+}
+
+.saturar img{
+    filter: saturate(40%);
+}
+
+.opacitat img{
+    filter: opacity(20%);
+}
+
+.fruita{
+    width: 150px;
+    height: 150px;
+    background-image: url(../img/fresa.png);
+    background-repeat: no-repeat;
+    background-size: 200px;
+    background-position: center;
+}
+
+.superposat{
+    width: 150px;
+    height: 150px;
+    background-image: url(../img/pngtree-realictic-delicious-orange-fruit-png-image_17191993.png);
+    background-repeat: no-repeat;
+    background-size: 150px;
+    background-position: center;
+}
+
+.multiplicar .fruita{
+    mix-blend-mode: multiply;
+}
+
+.trama .fruita{
+    mix-blend-mode: screen;
+}
+
+.superposar .fruita{
+    mix-blend-mode: overlay;
+}
+
+.enfosquir .fruita{
+    mix-blend-mode: darken;
+}
+
+.aclarir .fruita{
+    mix-blend-mode: lighten;
+}
+
+.colormesfosc .fruita{
+    mix-blend-mode: color-dodge;
+}
+
+.colormesclar .fruita{
+    mix-blend-mode: color-burn;
+}
+
+.llumintensa .fruita{
+    mix-blend-mode: hard-light;
+}
+
+.llumsuau .fruita{
+    mix-blend-mode: soft-light;
+}
+
+.diferencia .fruita{
+    mix-blend-mode: difference;
+}
+
+.exclusio .fruita{
+    mix-blend-mode: exclusion;
+}
+
+.to2 .fruita{
+    mix-blend-mode: hue;
+}
+
+.saturacio .fruita{
+    mix-blend-mode: saturation;
+}
+
+.color .fruita{
+    mix-blend-mode: color;
+}
+
+.lluminositat2 .fruita{
+    mix-blend-mode: lighten;
+}
